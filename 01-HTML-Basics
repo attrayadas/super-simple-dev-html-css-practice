@@ -1,0 +1,8 @@
+<script>start("/Users/attraya/Documents/Dev/super-simple-dev-practice/01-HTML-Basics/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("1a.html","1a.html",0,22,"22 B",1777187705,"26/04/2026, 12:45:05");</script>
+<script>addRow("1b.html","1b.html",0,49,"49 B",1777187889,"26/04/2026, 12:48:09");</script>
+<script>addRow("1c.html","1c.html",0,19,"19 B",1777187953,"26/04/2026, 12:49:13");</script>
+<script>addRow("1d.html","1d.html",0,94,"94 B",1777188057,"26/04/2026, 12:50:57");</script>
+<script>addRow("1e.html","1e.html",0,72,"72 B",1777188426,"26/04/2026, 12:57:06");</script>
+<script>addRow("1f.html","1f.html",0,187,"187 B",1777188588,"26/04/2026, 12:59:48");</script>
